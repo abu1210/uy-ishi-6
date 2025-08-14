@@ -1,0 +1,82 @@
+body{
+    background-color:rgb(170, 80, 80) ;
+}
+
+.container{
+    color: yellow;
+}
+
+h1{
+    text-align: center;
+    color: white;
+}
+
+h2{
+    margin-left: 300px;
+}
+
+
+
+
+
+
+
+
+
+
+
+ul {
+    display: flex;
+    justify-content: space-evenly;
+    list-style: none;
+    
+}
+
+
+
+
+.logo {
+    font-size: 40px;
+    margin-top: -20px;
+}
+
+
+.card img {
+    width: 300px;
+}
+
+
+.card {
+    width: 300px;
+    background-color: black;
+    color: white;
+    margin-top: 45px;
+    height: 400px;
+}
+
+
+.card p {
+    text-align: center;
+    
+}
+
+
+
+.section1 {
+    display: grid;
+    justify-content: space-evenly;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin-left:105px;
+}
+
+body {
+    font-family: Inter;
+font-weight: 700;
+font-style: Bold;
+font-size: 24px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+vertical-align: middle;
+
+}
